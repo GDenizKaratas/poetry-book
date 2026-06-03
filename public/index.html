@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Şiir Kitabım</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-inner">
+        <span class="book-label">Şiir Kitabım</span>
+        <div class="nav-cluster">
+          <button class="nav-btn" id="prev-btn" title="Önceki (←)" disabled>
+            &#8592;
+          </button>
+          <span class="page-indicator" id="page-indicator"></span>
+          <button class="nav-btn" id="next-btn" title="Sonraki (→)">
+            &#8594;
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Şiir açılımı -->
+    <main class="spread" id="spread">
+      <div class="image-side">
+        <img id="poem-img" src="" alt="" />
+      </div>
+      <div class="text-side">
+        <h1 class="poem-title" id="poem-title"></h1>
+        <div class="poem-body" id="poem-body"></div>
+
+        <div class="feedback-section">
+          <div class="feedback-row">
+            <button class="feedback-btn" id="btn-photo">
+              Fotoğrafı beğenmedim
+            </button>
+            <button class="feedback-btn" id="btn-text">Şiiri beğenmedim</button>
+          </div>
+          <textarea
+            id="feedback-note"
+            class="feedback-note"
+            placeholder="Not ekle (opsiyonel)…"
+          ></textarea>
+          <button class="next-poem-btn" id="next-poem-btn">Sıradaki →</button>
+        </div>
+      </div>
+    </main>
+
+    <!-- Kapanış sayfası — 25. şiirden sonra -->
+    <section class="finale hidden" id="finale">
+      <div class="finale-inner">
+        <div class="fin-top">
+          <div class="fin-ornament">❧</div>
+          <h2 class="fin-heading">İncelemeniz tamamlandı</h2>
+          <p class="fin-desc">
+            Notlarınızı kopyalayabilir ya da e-posta ile gönderebilirsiniz.
+          </p>
+          <div class="fin-btns">
+            <button class="action-btn btn-copy" id="fin-copy-btn">
+              <svg
+                width="13"
+                height="13"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect x="9" y="9" width="13" height="13" rx="2" />
+                <path
+                  d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"
+                />
+              </svg>
+              Kopyala
+            </button>
+            <button class="action-btn btn-email" id="fin-email-btn">
+              <svg
+                width="13"
+                height="13"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+              E-posta Gönder
+            </button>
+          </div>
+        </div>
+        <div class="fin-list" id="fin-list"></div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="nav-cluster">
+        <button class="nav-btn" id="prev-btn-f" title="Önceki (←)" disabled>
+          &#8592;
+        </button>
+        <span class="page-indicator" id="page-indicator-f"></span>
+        <button class="nav-btn" id="next-btn-f" title="Sonraki (→)">
+          &#8594;
+        </button>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,10 @@
+# Build çıktıları — Vercel bunları her push'ta yeniden üretir
+public/images/
+public/manifest.json
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
