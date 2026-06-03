@@ -1,5 +1,5 @@
 {
   "version": 2,
-  "buildCommand": "python3 build.py",
+  "buildCommand": "python3 -m pip install python-docx && python3 build.py",
   "outputDirectory": "public"
 }
