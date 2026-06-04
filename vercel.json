@@ -1,6 +1,4 @@
 {
-  "$schema": "https://openapi.vercel.sh/vercel.json",
-  "installCommand": "python3 -m pip install -r requirements.txt",
-  "buildCommand": "python3 build.py",
+  "buildCommand": "uv run python3 build.py",
   "outputDirectory": "public"
 }
